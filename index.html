@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1" />
+  <title>your_support_contact bio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <!-- Центрированный заголовок -->
+    <header class="header">
+      <div id="site-title" class="title">your_support_contact <span class="muted">bio</span></div>
+      <div class="small-note">Сетка</div>
+    </header>
+
+    <!-- Карточки -->
+    <section class="cards">
+      <!-- Каналы -->
+      <article class="card" id="card-channels" tabindex="0" aria-haspopup="dialog" aria-controls="modal">
+        <div class="card-inner">
+          <div class="card-top">
+            <h2 class="card-title">Каналы</h2>
+            <div class="card-sub muted">Общая аудитория: <strong>4000</strong></div>
+          </div>
+          <div class="card-mid">
+            <div class="price-label muted">Цена по сетке</div>
+            <div class="price big">500 ₽</div>
+            <div class="lead muted">Привод: от 100 чел — <strong>5 ₽/чел</strong></div>
+          </div>
+          <div class="card-foot">
+            <div class="info-box">
+              <div class="info-title">Детали</div>
+              <div class="info-text">Ставки фиксированы по всей сетке. Под ключ: крео + размещение.</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Боты -->
+      <article class="card" id="card-bots" tabindex="0" aria-haspopup="dialog" aria-controls="modal">
+        <div class="card-inner">
+          <div class="card-top">
+            <h2 class="card-title">Боты</h2>
+            <div class="card-sub muted">Аудитория каждого: <strong>4000</strong></div>
+          </div>
+          <div class="card-mid">
+            <div class="price-row">
+              <div class="label">ОП</div>
+              <div class="val accent">по договорённости</div>
+            </div>
+            <div class="price-row">
+              <div class="label">Старт/раскрутка</div>
+              <div class="val accent">от 300 ₽</div>
+            </div>
+            <div class="price-row">
+              <div class="label">Места в заданиях</div>
+              <div class="val accent">2 ₽ / чел</div>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- Кнопки -->
+    <nav class="actions">
+      <button id="btn-write" class="action-btn" data-href="https://t.me/your_support_contact">
+        <img src="webp/1.webp" class="btn-anim" aria-hidden="true" alt="">
+        <span class="btn-text">Написать</span>
+      </button>
+
+      <button id="btn-reviews" class="action-btn ghost" data-href="https://t.me/your_reviews_channel">
+        <img src="webp/2.webp" class="btn-anim" aria-hidden="true" alt="">
+        <span class="btn-text">Отзывы</span>
+      </button>
+    </nav>
+  </main>
+
+  <!-- Модальное окно -->
+  <div id="modal" class="modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-card" role="document">
+      <button class="modal-close" id="modal-close" aria-label="Закрыть">✕</button>
+      <h3 class="modal-title">Выберите канал / бота</h3>
+      <div class="modal-list" id="modal-list">
+        <a class="modal-item" data-href="https://t.me/placeholder_channel_1">Канал 1 — @yourgoros</a>
+        <a class="modal-item" data-href="https://t.me/placeholder_channel_2">Канал 2 — @masagefor</a>
+        <a class="modal-item" data-href="https://t.me/placeholder_channel_3">Канал 3 — @channel_3</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
